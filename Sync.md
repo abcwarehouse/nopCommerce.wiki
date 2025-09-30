@@ -1,7 +1,7 @@
 * Public IP: 167.123.137.79 (doesn't allow direct connections, use private IP from a different VM in network)
 * Private IP: 192.168.253.79
 * User: Magento
-* Password: _**ASK AROUND FOR IT**_
+* Password: _**ASK AROUND FOR IT IN BASECAMP**_
 
 ### View Scheduled Task Structure
 
